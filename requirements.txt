@@ -5,5 +5,5 @@ PyJWT==2.10.1
 xmlschema==4.1.0
 flasgger==0.9.7.1
 python-dotenv==1.1.1
-cryptography==45.0.4
+cryptography==46.0.5
 tzdata==2025.2
